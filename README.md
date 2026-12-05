@@ -31,7 +31,7 @@
     "Top 80 Finalist — HackCellence 2026 (44K+ entrants) — Booking Holdings • 2026" <a href="https://lnkd.in/p/gGdesRfB">↗</a>,
     "2nd Runner-up — Hack The Matrix (GenAI) — UnsaidTalks Education • 2025" <a href="https://app.credissuer.com/credentials/verify/4b2d88d5e755b79c44ab40b2f8d49bc7e42ff1e63f49a3877a804a684df5f5ad">↗</a>,
     "3rd Runner-up — Emotion Cipher Hackathon — UnsaidTalks Education • 2025",
-    "Finalist — Hacknovate 7.0 — ABES Engineering College • 2026",
+    "Finalist — Hacknovate 7.0 — ABES Engineering College • 2026" <a href="https://lnkd.in/p/gnycJzCg">↗</a>,
     "2nd Runner-up — SRM Rapid Chess Winter Arena • 2025" <a href="https://www.linkedin.com/posts/-adit-jain_srmist-chess-competition-activity-7393573154671181824-ySyx">↗</a>,
     "Semi-Finalist — Convolve 4.0 Pan-IIT AI/ML Hackathon • 2026" <a href="https://verification.givemycertificate.com/v/a9151946-fe65-4913-af7d-5f65fbd46781">↗</a>,
     "Table Tennis CBSE Clusters — Shivalik International School, Haldwani • 2019"
