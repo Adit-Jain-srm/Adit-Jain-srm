@@ -1,7 +1,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/-adit-jain)
-[![CV](https://img.shields.io/badge/CV-00C4CC?style=for-the-badge&logo=canva&logoColor=white)](https://canva.link/adit-jain-cv)
+[![CV](https://img.shields.io/badge/CV-00C4CC?style=for-the-badge&logo=canva&logoColor=white)](https://canva.link/2nnwb886b2sjtqd)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Adit-Jain-srm)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/adit-jain.fd042c56)
 [![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/aditjain/)
@@ -25,6 +25,20 @@
   ]
 }
 ```
+
+**Achievements**
+
+- [AIR 12 in Engineering Mavericks — Naukri Campus Young Turks (3L+ participants) • 2026](https://www.naukri.com/campus/certificates/young_turks_round26_r2_engineering_achievement/v0/6ae9d5fbc7f7415e109f01ff)
+- [Finalist (Top 10) — World Wide Vibes Hackathon (100+ countries) — GenAI.Works • 2026](https://www.linkedin.com/posts/-adit-jain_wwv-hackathon-activity-7463548981328101376-8hDC)
+- [1st Place — CodeClash National Hackathon — GradRight • 2026](https://www.linkedin.com/posts/-adit-jain_codeclash-gradright-hackathonwinner-activity-7505882587043815424-1YDf)
+- [1st Place — Virtual MBA Interview AI Hackathon — HackHound Club, SRM • 2025](https://www.linkedin.com/posts/-adit-jain_firstplace-hackathonwin-aiprojects-activity-7409156147468935170-mqz-)
+- [Top 80 Finalist — HackCellence 2026 (44K+ entrants) — Booking Holdings • 2026](https://lnkd.in/p/gGdesRfB)
+- [2nd Runner-up — Hack The Matrix (GenAI) — UnsaidTalks Education • 2025](https://app.credissuer.com/credentials/verify/4b2d88d5e755b79c44ab40b2f8d49bc7e42ff1e63f49a3877a804a684df5f5ad)
+- 3rd Runner-up — Emotion Cipher Hackathon — UnsaidTalks Education • 2025
+- Finalist — Hacknovate 7.0 — ABES Engineering College • 2026
+- [2nd Runner-up — SRM Rapid Chess Winter Arena • 2025](https://www.linkedin.com/posts/-adit-jain_srmist-chess-competition-activity-7393573154671181824-ySyx)
+- [Semi-Finalist — Convolve 4.0 Pan-IIT AI/ML Hackathon • 2026](https://verification.givemycertificate.com/v/a9151946-fe65-4913-af7d-5f65fbd46781)
+- Represented school at Table Tennis CBSE Clusters — Shivalik International School, Haldwani • 2019
 
 I build AI systems that don't just predict — they **reason, orchestrate, and self-improve**. Multi-agent swarms that get better every cycle. Adversarial training loops that harden models while you sleep. RAG pipelines that actually work in production. IDE skills that make other developers' agents smarter.
 
@@ -250,7 +264,7 @@ npx skills@latest add Adit-Jain-srm/skill-forge
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Adit-Jain-srm&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)](https://git.io/streak-stats)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Adit-Jain-srm&theme=github-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Adit-Jain-srm&theme=github-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff)
 
 </div>
 
@@ -261,7 +275,7 @@ npx skills@latest add Adit-Jain-srm/skill-forge
 ## 📄 Full CV & Certs
 
 > **The full story — experience, certs, education, and everything in between:**  
-> [![CV](https://img.shields.io/badge/View_Full_CV-00C4CC?style=for-the-badge&logo=canva&logoColor=white)](https://canva.link/adit-jain-cv)
+> [![CV](https://img.shields.io/badge/View_Full_CV-00C4CC?style=for-the-badge&logo=canva&logoColor=white)](https://canva.link/2nnwb886b2sjtqd)
 
 ---
 
