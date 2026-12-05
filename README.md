@@ -22,23 +22,22 @@
     "reads existential psychology for fun",
     "runs on coffee with extra sugar ☕",
     "turns napkin ideas into live URLs"
+  ],
+  "achievements": [
+    "AIR 12 — Engineering Mavericks, Naukri Campus Young Turks (3L+ participants) • 2026",
+    "Finalist (Top 10) — World Wide Vibes Hackathon (100+ countries) — GenAI.Works • 2026",
+    "1st Place — CodeClash National Hackathon — GradRight • 2026",
+    "1st Place — Virtual MBA Interview AI Hackathon — HackHound Club, SRM • 2025",
+    "Top 80 Finalist — HackCellence 2026 (44K+ entrants) — Booking Holdings • 2026",
+    "2nd Runner-up — Hack The Matrix (GenAI) — UnsaidTalks Education • 2025",
+    "3rd Runner-up — Emotion Cipher Hackathon — UnsaidTalks Education • 2025",
+    "Finalist — Hacknovate 7.0 — ABES Engineering College • 2026",
+    "2nd Runner-up — SRM Rapid Chess Winter Arena • 2025",
+    "Semi-Finalist — Convolve 4.0 Pan-IIT AI/ML Hackathon • 2026",
+    "Table Tennis CBSE Clusters — Shivalik International School, Haldwani • 2019"
   ]
 }
 ```
-
-**Achievements**
-
-- [AIR 12 in Engineering Mavericks — Naukri Campus Young Turks (3L+ participants) • 2026](https://www.naukri.com/campus/certificates/young_turks_round26_r2_engineering_achievement/v0/6ae9d5fbc7f7415e109f01ff)
-- [Finalist (Top 10) — World Wide Vibes Hackathon (100+ countries) — GenAI.Works • 2026](https://www.linkedin.com/posts/-adit-jain_wwv-hackathon-activity-7463548981328101376-8hDC)
-- [1st Place — CodeClash National Hackathon — GradRight • 2026](https://www.linkedin.com/posts/-adit-jain_codeclash-gradright-hackathonwinner-activity-7505882587043815424-1YDf)
-- [1st Place — Virtual MBA Interview AI Hackathon — HackHound Club, SRM • 2025](https://www.linkedin.com/posts/-adit-jain_firstplace-hackathonwin-aiprojects-activity-7409156147468935170-mqz-)
-- [Top 80 Finalist — HackCellence 2026 (44K+ entrants) — Booking Holdings • 2026](https://lnkd.in/p/gGdesRfB)
-- [2nd Runner-up — Hack The Matrix (GenAI) — UnsaidTalks Education • 2025](https://app.credissuer.com/credentials/verify/4b2d88d5e755b79c44ab40b2f8d49bc7e42ff1e63f49a3877a804a684df5f5ad)
-- 3rd Runner-up — Emotion Cipher Hackathon — UnsaidTalks Education • 2025
-- Finalist — Hacknovate 7.0 — ABES Engineering College • 2026
-- [2nd Runner-up — SRM Rapid Chess Winter Arena • 2025](https://www.linkedin.com/posts/-adit-jain_srmist-chess-competition-activity-7393573154671181824-ySyx)
-- [Semi-Finalist — Convolve 4.0 Pan-IIT AI/ML Hackathon • 2026](https://verification.givemycertificate.com/v/a9151946-fe65-4913-af7d-5f65fbd46781)
-- Represented school at Table Tennis CBSE Clusters — Shivalik International School, Haldwani • 2019
 
 I build AI systems that don't just predict — they **reason, orchestrate, and self-improve**. Multi-agent swarms that get better every cycle. Adversarial training loops that harden models while you sleep. RAG pipelines that actually work in production. IDE skills that make other developers' agents smarter.
 
