@@ -24,7 +24,7 @@
     "turns napkin ideas into live URLs"
   ],
   "achievements": [
-    "AIR 12 — Engineering Mavericks, Naukri Campus Young Turks (3L+ participants) • 2026" <a href="https://www.naukri.com/campus/certificates/young_turks_round26_r2_engineering_achievement/v0/6ae9d5fbc7f7415e109f01ff">↗</a>,
+    "AIR 12 — Engineering Mavericks, Naukri Campus Young Turks (3.5L+ participants) • 2026" <a href="https://www.naukri.com/campus/certificates/young_turks_round26_r2_engineering_achievement/v0/6ae9d5fbc7f7415e109f01ff">↗</a>,
     "Finalist (Top 10) — World Wide Vibes Hackathon (100+ countries) — GenAI.Works • 2026" <a href="https://www.linkedin.com/posts/-adit-jain_wwv-hackathon-activity-7463548981328101376-8hDC">↗</a>,
     "1st Place — CodeClash National Hackathon — GradRight • 2026" <a href="https://www.linkedin.com/posts/-adit-jain_codeclash-gradright-hackathonwinner-activity-7505882587043815424-1YDf">↗</a>,
     "1st Place — Virtual MBA Interview AI Hackathon — HackHound Club, SRM • 2025" <a href="https://www.linkedin.com/posts/-adit-jain_firstplace-hackathonwin-aiprojects-activity-7409156147468935170-mqz-">↗</a>,
